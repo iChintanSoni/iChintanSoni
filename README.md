@@ -59,35 +59,9 @@
 
 ---
 
-## 🧪 Featured Work
-
-### 🧠 AI Solution Assistant
-> Helps solution architects generate architecture based on client requirements  
-- Multi-agent orchestration  
-- LLM reasoning + structured outputs  
-- Tool-based architecture generation  
-
----
-
-### 📚 RAG System with Ollama
-> Local-first RAG pipeline with document ingestion  
-- Supports PDF, DOCX, PPTX  
-- Vector DB: Qdrant / Milvus  
-- LangChain + embeddings  
-
----
-
-### 💬 Sandesham (Messaging App)
-> Full-stack messaging platform  
-- Prisma + PostgreSQL  
-- Real-time messaging  
-- AI bot integration  
-
----
-
 ## 🧩 Current Interests
 
-- Agentic AI Systems (LangGraph, CrewAI, A2A)
+- Agentic AI Systems (DeepAgents, Langchain, LangGraph, A2A, MCP)
 - Local LLM infrastructure
 - AI + UX (making AI usable, not just powerful)
 - Distributed AI systems
