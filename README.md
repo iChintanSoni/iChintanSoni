@@ -26,6 +26,7 @@ I have also led teams of **20+ engineers** and enjoy turning complex engineering
 - Led engineering teams of **20+ developers**
 - **25K+ Stack Overflow reputation**, with **2.5M+ people reached** and 400+ answers
 - Building local-first assistants, RAG systems, multi-agent platforms, and developer tools
+- Compiling **393 best-practice skills** for AI coding assistants (Claude Code, Cursor, Copilot, AGENTS.md) via **[skills-master](https://github.com/iChintanSoni/skills-master)**
 - Creating **AI Foundations for Developers**, a practical video series that explains AI from first principles
 - Interested in open-source collaboration, technical leadership, and ambitious product ideas
 
@@ -50,6 +51,7 @@ I would love to collaborate with developers interested in AI agents, developer t
 | **[A2A UI](https://github.com/iChintanSoni/a2a-ui)** | A local-first workbench and embeddable React toolkit for building, testing, and debugging A2A servers | [Example-agent gallery](https://github.com/iChintanSoni/a2a-ui/issues/10) · [Accessibility](https://github.com/iChintanSoni/a2a-ui/issues/11) · [Issue templates](https://github.com/iChintanSoni/a2a-ui/issues/12) · [Contribution guide](https://github.com/iChintanSoni/a2a-ui/blob/main/CONTRIBUTING.md) |
 | **[AI Assistant](https://github.com/iChintanSoni/ai-assistant)** | A local AI assistant with streaming, approvals, memory, tools, sandboxed execution, and document RAG | [Containerized setup](https://github.com/iChintanSoni/ai-assistant/issues/1) · [Document fixtures and tests](https://github.com/iChintanSoni/ai-assistant/issues/2) · [Issue templates](https://github.com/iChintanSoni/ai-assistant/issues/3) · [Contribution guide](https://github.com/iChintanSoni/ai-assistant/blob/main/CONTRIBUTING.md) |
 | **[A2A + LangChain + MCP](https://github.com/iChintanSoni/a2a-langchain-mcp)** | An end-to-end local agent stack joining LangGraph agents, A2A, MCP tools, Redis, Ollama, and Kubernetes | [End-to-end tests](https://github.com/iChintanSoni/a2a-langchain-mcp/issues/4) · [Architecture docs](https://github.com/iChintanSoni/a2a-langchain-mcp/issues/5) · [Contribution guide](https://github.com/iChintanSoni/a2a-langchain-mcp/issues/6) |
+| **[skills-master](https://github.com/iChintanSoni/skills-master)** | A tool-agnostic compiler for AI coding-assistant "skills" — author best practices once, install into Claude Code, Cursor, Copilot, or any AGENTS.md-reading tool | [Author a skill](https://github.com/iChintanSoni/skills-master/blob/main/docs/authoring.md) · [Add a domain/emitter](https://github.com/iChintanSoni/skills-master/blob/main/CONTRIBUTING.md) · [Library health](https://github.com/iChintanSoni/skills-master/issues/129) · [Contribution guide](https://github.com/iChintanSoni/skills-master/blob/main/CONTRIBUTING.md) |
 
 Good contributions are not limited to large features. Reproducible bug reports, tests, examples, documentation improvements, accessibility fixes, and developer-experience refinements are all valuable.
 
@@ -77,15 +79,15 @@ A developer workbench for building, testing, and debugging Agent2Agent protocol 
 - Embeddable React hooks and components for A2A applications
 - Distributed as an npm-executable developer tool
 
-### [IBM Cloud Architecture Diagrams](https://github.com/iChintanSoni/ibm-cloud-architecture-diagram)
+### [skills-master](https://github.com/iChintanSoni/skills-master)
 
-A spec-aware, local-first editor for IBM Cloud architecture diagrams.
+A tool-agnostic best-practice "skills" library for mobile development, authored once and compiled for any AI coding tool.
 
-- Framework-independent TypeScript engine with semantic diagram elements
-- IBM Cloud icon catalog, validation rules, templates, and quick fixes
-- Web, VS Code, desktop, MCP, and agent-driven authoring surfaces
-- Git-friendly `.icad` format with SVG and PNG export
-- Accessibility-first design targeting WCAG 2.1 AA
+- 393 original best-practice skills across Apple and Android platform development
+- Compiles a single canonical format into Claude Code Agent Skills, Cursor rules, Copilot instructions, and AGENTS.md
+- Every skill cites verified, vendor-canonical sources with a `snapshot_date`
+- CI enforces linting, deterministic emitter snapshots, and registry/taxonomy drift checks
+- Distributed as an installable CLI
 
 ### [Compyla](https://github.com/iChintanSoni/compyla)
 
