@@ -1,6 +1,6 @@
 # Hi, I'm Chintan Soni 👋
 
-**AI Engineer at IBM · Open-source builder · Technical leader · Developer educator**
+**Senior Applied AI Engineer at IBM · Open-source builder · Technical leader · Developer educator**
 
 I build production-minded AI systems that connect agents, tools, enterprise knowledge, and thoughtful user experiences. Across **13+ years in software engineering**, I have worked from Android and frontend platforms to cloud-native full-stack systems, and now focus deeply on agentic AI, RAG, developer tooling, and AI product engineering.
 
